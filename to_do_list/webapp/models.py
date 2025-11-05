@@ -6,6 +6,9 @@ class Task(models.Model):
     description = models.TextField(null=False,
                                    blank=False,
                                    verbose_name='Описание')
+    full_description = models.TextField(null=True,
+                                        blank=True,
+                                        verbose_name='Подробное описание')
     status = models.CharField(max_length=30,
                               null=False,
                               blank=False,

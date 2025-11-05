@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9ed85469-0a0c-4c9b-9dd1-55fb562ab479" name="Changes" comment="created super user admin" />
+    <list default="true" id="9ed85469-0a0c-4c9b-9dd1-55fb562ab479" name="Changes" comment="create dump of auth and fixtures">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/to_do_list/webapp/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/to_do_list/webapp/models.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -47,7 +50,7 @@
     "RunOnceActivity.git.unshallow": "true",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "django.template.preview.state": "SHOW_EDITOR",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "homework__53",
     "junie.onboarding.icon.badge.shown": "true",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
@@ -91,7 +94,7 @@
       <workItem from="1762012510811" duration="7810000" />
       <workItem from="1762174692500" duration="354000" />
       <workItem from="1762182455959" duration="753000" />
-      <workItem from="1762337994730" duration="13932000" />
+      <workItem from="1762337994730" duration="15568000" />
     </task>
     <task id="LOCAL-00001" summary="create .gitignore">
       <option name="closed" value="true" />
@@ -213,7 +216,15 @@
       <option name="project" value="LOCAL" />
       <updated>1762363812560</updated>
     </task>
-    <option name="localTasksCounter" value="16" />
+    <task id="LOCAL-00016" summary="create dump of auth and fixtures">
+      <option name="closed" value="true" />
+      <created>1762364171591</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1762364171591</updated>
+    </task>
+    <option name="localTasksCounter" value="17" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -236,6 +247,7 @@
     <MESSAGE value="added styles from bootstrap" />
     <MESSAGE value="added deleting without confirmation" />
     <MESSAGE value="created super user admin" />
-    <option name="LAST_COMMIT_MESSAGE" value="created super user admin" />
+    <MESSAGE value="create dump of auth and fixtures" />
+    <option name="LAST_COMMIT_MESSAGE" value="create dump of auth and fixtures" />
   </component>
 </project>
