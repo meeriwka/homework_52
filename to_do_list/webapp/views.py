@@ -1,6 +1,7 @@
-from django.shortcuts import render, get_object_or_404
+from django.shortcuts import render, get_object_or_404, redirect
 from webapp.models import Task, STATUS_CHOICES
 from django.http import HttpResponseRedirect
+
 
 
 def tasks_list_view(request):
@@ -9,7 +10,7 @@ def tasks_list_view(request):
     return render(request, 'tasks_list.html', context)
 
 
-def task_create_view(request):
+def task_create_view(request, *args, **kwargs):
     if request.method == 'GET':
         context = {
             'STATUS_CHOICES': STATUS_CHOICES
@@ -19,14 +20,14 @@ def task_create_view(request):
         description = request.POST.get('description')
         status = request.POST.get('status')
         deadline = request.POST.get('deadline')
-        Task.objects.create(description=description, status=status, deadline=deadline)
-        return HttpResponseRedirect('/')
+        task = Task.objects.create(description=description, status=status, deadline=deadline)
+        return redirect('task_detail', pk = task.pk)
 
 
 def task_delete_view(request, *args, pk, **kwargs):
     task = get_object_or_404(Task, pk=pk)
     task.delete()
-    return HttpResponseRedirect('/')
+    return redirect('tasks_list')
 
 
 
