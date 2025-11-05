@@ -4,9 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9ed85469-0a0c-4c9b-9dd1-55fb562ab479" name="Changes" comment="create dump of auth and fixtures">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/to_do_list/webapp/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/to_do_list/webapp/models.py" afterDir="false" />
+    <list default="true" id="9ed85469-0a0c-4c9b-9dd1-55fb562ab479" name="Changes" comment="создала новое поле в модели задачи для подробного описания и создала миграцию">
+      <change beforePath="$PROJECT_DIR$/to_do_list/webapp/fixtures/dump.json" beforeDir="false" afterPath="$PROJECT_DIR$/to_do_list/webapp/fixtures/dump.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -94,7 +93,7 @@
       <workItem from="1762012510811" duration="7810000" />
       <workItem from="1762174692500" duration="354000" />
       <workItem from="1762182455959" duration="753000" />
-      <workItem from="1762337994730" duration="15568000" />
+      <workItem from="1762337994730" duration="16984000" />
     </task>
     <task id="LOCAL-00001" summary="create .gitignore">
       <option name="closed" value="true" />
@@ -224,7 +223,15 @@
       <option name="project" value="LOCAL" />
       <updated>1762364171591</updated>
     </task>
-    <option name="localTasksCounter" value="17" />
+    <task id="LOCAL-00017" summary="создала новое поле в модели задачи для подробного описания и создала миграцию">
+      <option name="closed" value="true" />
+      <created>1762366557198</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1762366557198</updated>
+    </task>
+    <option name="localTasksCounter" value="18" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -248,6 +255,7 @@
     <MESSAGE value="added deleting without confirmation" />
     <MESSAGE value="created super user admin" />
     <MESSAGE value="create dump of auth and fixtures" />
-    <option name="LAST_COMMIT_MESSAGE" value="create dump of auth and fixtures" />
+    <MESSAGE value="создала новое поле в модели задачи для подробного описания и создала миграцию" />
+    <option name="LAST_COMMIT_MESSAGE" value="создала новое поле в модели задачи для подробного описания и создала миграцию" />
   </component>
 </project>
