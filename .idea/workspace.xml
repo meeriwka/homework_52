@@ -4,18 +4,29 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9ed85469-0a0c-4c9b-9dd1-55fb562ab479" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/homework_52.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="9ed85469-0a0c-4c9b-9dd1-55fb562ab479" name="Changes" comment="moved files to correct the project structure">
+      <change beforePath="$PROJECT_DIR$/.idea/homework_52.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/homework_52.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/to_do_list/webapp/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/to_do_list/webapp/models.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ChangesViewManager">
+    <option name="groupingKeys">
+      <option value="directory" />
+      <option value="repository" />
+    </option>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+        <option value="Setup Script" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -42,10 +53,16 @@
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
     &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
 }</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\user\PT_24_Attractor\MONTH_7\homework_52\to_do_list" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -64,11 +81,64 @@
       <workItem from="1761812466942" duration="20000" />
       <workItem from="1761812509405" duration="2210000" />
       <workItem from="1762007688151" duration="30000" />
-      <workItem from="1762012510811" duration="2438000" />
+      <workItem from="1762012510811" duration="7810000" />
+      <workItem from="1762174692500" duration="354000" />
+      <workItem from="1762182455959" duration="753000" />
+      <workItem from="1762337994730" duration="1731000" />
     </task>
+    <task id="LOCAL-00001" summary="create .gitignore">
+      <option name="closed" value="true" />
+      <created>1762014996907</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1762014996907</updated>
+    </task>
+    <task id="LOCAL-00002" summary="added new webapp app to settings">
+      <option name="closed" value="true" />
+      <created>1762016968510</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1762016968510</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Added Task model with description, status and deadline">
+      <option name="closed" value="true" />
+      <created>1762019034318</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1762019034318</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Registered Task model in Admin">
+      <option name="closed" value="true" />
+      <created>1762019062239</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1762019062239</updated>
+    </task>
+    <task id="LOCAL-00005" summary="moved files to correct the project structure">
+      <option name="closed" value="true" />
+      <created>1762339916214</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1762339916214</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="create requirements.txt" />
+    <MESSAGE value="create .gitignore" />
+    <MESSAGE value="added new webapp app to settings" />
+    <MESSAGE value="Added Task model with description, status and deadline" />
+    <MESSAGE value="Registered Task model in Admin" />
+    <MESSAGE value="moved files to correct the project structure" />
+    <option name="LAST_COMMIT_MESSAGE" value="moved files to correct the project structure" />
   </component>
 </project>
