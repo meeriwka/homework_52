@@ -28,3 +28,8 @@ def task_delete_view(request, *args, pk, **kwargs):
     task.delete()
     return HttpResponseRedirect('/')
 
+
+
+def task_detail_view(request, pk):
+    task = Task.objects.get(pk=pk)
+    return render(request, 'task_detail.html', {'task': task})
