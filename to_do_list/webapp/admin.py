@@ -6,7 +6,8 @@ from webapp.models import Task
 class TaskAdmin(admin.ModelAdmin):
     list_display = ('id', 'description', 'deadline', 'status')
     list_filter = ['status', 'description']
-    search_fields = ['description']
+    search_fields = ['description', 'deadline']
+
 
 
 
