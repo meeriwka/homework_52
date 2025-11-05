@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Create</title>
+</head>
+<body>
+<h1>Create task</h1>
+<form action="tasks/add/" method="post">
+    {% csrf_token %}
+    <label>Description:</label>
+    <input type="text" name="description"/><br/>
+    <label>Status</label>
+    <select name="status">
+        {% for status in STATUS_CHOICES %}
+        <option value="{{ status.value }}">{{ status.display }}</option>
+        {% endfor %}
+    </select>
+    <label>Deadline</label>
+    <input type='text' placeholder="YYYY-mm-dd" name="deadline"><br/>
+    <br/>
+    <input type="submit" value="Add">
+</form>
+</body>
+</html>

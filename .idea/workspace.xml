@@ -4,12 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9ed85469-0a0c-4c9b-9dd1-55fb562ab479" name="Changes" comment="migrated Task model">
-      <change afterPath="$PROJECT_DIR$/to_do_list/webapp/tasks_list.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/to_do_list/webapp/urls.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/homework_52.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/homework_52.iml" afterDir="false" />
+    <list default="true" id="9ed85469-0a0c-4c9b-9dd1-55fb562ab479" name="Changes" comment="moved tasks_list.html to templates directory">
+      <change afterPath="$PROJECT_DIR$/to_do_list/webapp/templates/task_create.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/to_do_list/to_do_list/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/to_do_list/to_do_list/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/to_do_list/webapp/templates/tasks_list.html" beforeDir="false" afterPath="$PROJECT_DIR$/to_do_list/webapp/templates/tasks_list.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/to_do_list/webapp/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/to_do_list/webapp/views.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -27,8 +25,8 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Setup Script" />
-        <option value="HTML File" />
         <option value="Python Script" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
@@ -53,6 +51,7 @@
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "django.template.preview.state": "SHOW_EDITOR",
     "git-widget-placeholder": "master",
     "junie.onboarding.icon.badge.shown": "true",
     "node.js.detected.package.eslint": "true",
@@ -72,6 +71,7 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\user\PT_24_Attractor\MONTH_7\homework_52\to_do_list\webapp\templates" />
       <recent name="C:\Users\user\PT_24_Attractor\MONTH_7\homework_52\to_do_list" />
     </key>
   </component>
@@ -96,7 +96,7 @@
       <workItem from="1762012510811" duration="7810000" />
       <workItem from="1762174692500" duration="354000" />
       <workItem from="1762182455959" duration="753000" />
-      <workItem from="1762337994730" duration="4010000" />
+      <workItem from="1762337994730" duration="6157000" />
     </task>
     <task id="LOCAL-00001" summary="create .gitignore">
       <option name="closed" value="true" />
@@ -154,7 +154,23 @@
       <option name="project" value="LOCAL" />
       <updated>1762341171640</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="added tasks_list_view, tasks_list.html, and registered url">
+      <option name="closed" value="true" />
+      <created>1762343301245</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1762343301245</updated>
+    </task>
+    <task id="LOCAL-00009" summary="moved tasks_list.html to templates directory">
+      <option name="closed" value="true" />
+      <created>1762343407109</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1762343407109</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -169,6 +185,8 @@
     <MESSAGE value="moved files to correct the project structure" />
     <MESSAGE value="rewrote status and deadline fields in the Task model" />
     <MESSAGE value="migrated Task model" />
-    <option name="LAST_COMMIT_MESSAGE" value="migrated Task model" />
+    <MESSAGE value="added tasks_list_view, tasks_list.html, and registered url" />
+    <MESSAGE value="moved tasks_list.html to templates directory" />
+    <option name="LAST_COMMIT_MESSAGE" value="moved tasks_list.html to templates directory" />
   </component>
 </project>
