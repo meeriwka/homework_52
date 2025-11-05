@@ -1,4 +1,4 @@
-from django.shortcuts import render
+from django.shortcuts import render, get_object_or_404
 from webapp.models import Task, STATUS_CHOICES
 from django.http import HttpResponseRedirect
 
@@ -21,4 +21,10 @@ def task_create_view(request):
         deadline = request.POST.get('deadline')
         Task.objects.create(description=description, status=status, deadline=deadline)
         return HttpResponseRedirect('/')
+
+
+def task_delete_view(request, *args, pk, **kwargs):
+    task = get_object_or_404(Task, pk=pk)
+    task.delete()
+    return HttpResponseRedirect('/')
 

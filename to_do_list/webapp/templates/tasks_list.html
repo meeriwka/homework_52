@@ -19,6 +19,7 @@
                 <div class="fw-bold">Description: {{ task.description }}</div>
                 <div>Status: {{ task.status }}</div>
                 <div>Deadline: {{ task.deadline }}</div>
+                <a href="{% url 'task_delete' task.id %}" class="btn btn-primary">Delete</a>
             </div>
             <span class="badge text-bg-primary rounded-pill"></span>
         </li>
