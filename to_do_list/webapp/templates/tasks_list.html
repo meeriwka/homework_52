@@ -5,12 +5,17 @@
     <title>Tasks</title>
 </head>
 <body>
+
+
 <p><a href="{% url 'task_create' %}">Add new task</a></p>
 <h1>Tasks:</h1>
 {% for task in tasks %}
-    <h2>{{ task.description }}</h2>
-    <p>{{ task.status }}</p>
-    <p>{{ task.deadline }}</p>
+    <div>
+    <h2>Description: {{ task.description }}</h2>
+    <p>Status: {{ task.status }}</p>
+    <p>Deadline: {{ task.deadline }}</p>
+    </div>
 {% endfor %}
+
 </body>
 </html>

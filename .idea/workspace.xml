@@ -4,7 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9ed85469-0a0c-4c9b-9dd1-55fb562ab479" name="Changes" comment="added task_create_view, task_create.html and registered url" />
+    <list default="true" id="9ed85469-0a0c-4c9b-9dd1-55fb562ab479" name="Changes" comment="replaced # with the link in tasks_list.html">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/to_do_list/webapp/templates/task_create.html" beforeDir="false" afterPath="$PROJECT_DIR$/to_do_list/webapp/templates/task_create.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/to_do_list/webapp/templates/tasks_list.html" beforeDir="false" afterPath="$PROJECT_DIR$/to_do_list/webapp/templates/tasks_list.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/to_do_list/webapp/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/to_do_list/webapp/views.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -91,7 +96,7 @@
       <workItem from="1762012510811" duration="7810000" />
       <workItem from="1762174692500" duration="354000" />
       <workItem from="1762182455959" duration="753000" />
-      <workItem from="1762337994730" duration="6465000" />
+      <workItem from="1762337994730" duration="9347000" />
     </task>
     <task id="LOCAL-00001" summary="create .gitignore">
       <option name="closed" value="true" />
@@ -173,7 +178,15 @@
       <option name="project" value="LOCAL" />
       <updated>1762345953475</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="replaced # with the link in tasks_list.html">
+      <option name="closed" value="true" />
+      <created>1762346251623</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1762346251623</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -191,6 +204,7 @@
     <MESSAGE value="added tasks_list_view, tasks_list.html, and registered url" />
     <MESSAGE value="moved tasks_list.html to templates directory" />
     <MESSAGE value="added task_create_view, task_create.html and registered url" />
-    <option name="LAST_COMMIT_MESSAGE" value="added task_create_view, task_create.html and registered url" />
+    <MESSAGE value="replaced # with the link in tasks_list.html" />
+    <option name="LAST_COMMIT_MESSAGE" value="replaced # with the link in tasks_list.html" />
   </component>
 </project>
