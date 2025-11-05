@@ -4,8 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9ed85469-0a0c-4c9b-9dd1-55fb562ab479" name="Changes" comment="rewrote status and deadline fields in the Task model">
+    <list default="true" id="9ed85469-0a0c-4c9b-9dd1-55fb562ab479" name="Changes" comment="migrated Task model">
+      <change afterPath="$PROJECT_DIR$/to_do_list/webapp/tasks_list.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/to_do_list/webapp/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/homework_52.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/homework_52.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/to_do_list/to_do_list/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/to_do_list/to_do_list/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/to_do_list/webapp/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/to_do_list/webapp/views.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -21,8 +26,9 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Python Script" />
         <option value="Setup Script" />
+        <option value="HTML File" />
+        <option value="Python Script" />
       </list>
     </option>
   </component>
@@ -40,7 +46,9 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.OpenDjangoStructureViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -52,6 +60,7 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.intellij.python.django.customization.DjangoModulesConfigurable",
     "to.speed.mode.migration.done": "true",
     "vue.rearranger.settings.migration": "true"
   },
@@ -87,7 +96,7 @@
       <workItem from="1762012510811" duration="7810000" />
       <workItem from="1762174692500" duration="354000" />
       <workItem from="1762182455959" duration="753000" />
-      <workItem from="1762337994730" duration="1946000" />
+      <workItem from="1762337994730" duration="4010000" />
     </task>
     <task id="LOCAL-00001" summary="create .gitignore">
       <option name="closed" value="true" />
@@ -137,7 +146,15 @@
       <option name="project" value="LOCAL" />
       <updated>1762340898591</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="migrated Task model">
+      <option name="closed" value="true" />
+      <created>1762341171640</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1762341171640</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -151,6 +168,7 @@
     <MESSAGE value="Registered Task model in Admin" />
     <MESSAGE value="moved files to correct the project structure" />
     <MESSAGE value="rewrote status and deadline fields in the Task model" />
-    <option name="LAST_COMMIT_MESSAGE" value="rewrote status and deadline fields in the Task model" />
+    <MESSAGE value="migrated Task model" />
+    <option name="LAST_COMMIT_MESSAGE" value="migrated Task model" />
   </component>
 </project>
