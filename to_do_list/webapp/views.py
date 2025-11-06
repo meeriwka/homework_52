@@ -1,6 +1,6 @@
 from django.shortcuts import render, get_object_or_404, redirect
+from webapp.forms import TaskForm
 from webapp.models import Task, STATUS_CHOICES
-from django.http import HttpResponseRedirect
 
 
 
@@ -12,16 +12,24 @@ def tasks_list_view(request):
 
 def task_create_view(request, *args, **kwargs):
     if request.method == 'GET':
+        form = TaskForm()
         context = {
-            'STATUS_CHOICES': STATUS_CHOICES
+            'STATUS_CHOICES': STATUS_CHOICES,
+            'form': form
         }
         return render(request, 'task_create.html', context)
     elif request.method == 'POST':
-        description = request.POST.get('description')
-        status = request.POST.get('status')
-        deadline = request.POST.get('deadline')
-        task = Task.objects.create(description=description, status=status, deadline=deadline)
-        return redirect('task_detail', pk = task.pk)
+        form = TaskForm(data=request.POST)
+        if form.is_valid():
+            task = Task.objects.create(
+                description = form.cleaned_data['description'],
+                full_description = form.cleaned_data['full_description'],
+                status = form.cleaned_data['status'],
+                deadline = form.cleaned_data['deadline'],
+            )
+            return redirect('task_detail', pk = task.pk)
+        else:
+            return render(request, 'task_create.html', {'form': form, 'STATUS_CHOICES': STATUS_CHOICES})
 
 
 def task_delete_view(request, *args, pk, **kwargs):
@@ -39,15 +47,26 @@ def task_detail_view(request, pk):
 def task_update_view(request, pk):
     task = get_object_or_404(Task, pk=pk)
     if request.method == 'GET':
+        form = TaskForm(initial={
+                'description': task.description,
+                'full_description': task.full_description,
+                'status': task.status,
+                'deadline': task.deadline
+        })
         context = {
             'STATUS_CHOICES': STATUS_CHOICES,
-            'task': task
+            'task': task,
+            'form': form
         }
         return render(request, 'task_update.html', context)
     elif request.method == 'POST':
-        task.description = request.POST.get('description')
-        task.status = request.POST.get('status')
-        task.full_description = request.POST.get('full_description')
-        task.deadline = request.POST.get('deadline')
-        task.save()
-        return redirect('task_detail', pk = task.pk)
+        form = TaskForm(data=request.POST)
+        if form.is_valid():
+            task.description = form.cleaned_data['description']
+            task.full_description = form.cleaned_data['full_description']
+            task.status = form.cleaned_data['status']
+            task.deadline = form.cleaned_data['deadline']
+            task.save()
+            return redirect('task_detail', pk = task.pk)
+        else:
+            return render(request, 'task_update.html', {'form': form, 'STATUS_CHOICES': STATUS_CHOICES})
