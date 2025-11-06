@@ -1,10 +1,26 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
+{% csrf_token %}
+    <p>
+    <label>Description:</label>
+    <input type="text" name="description" value="{{ task.description }}">
+    </p>
 
-</body>
-</html>
+    <p>
+    <label>Full description:</label>
+    <input type="text" name="full_description" value="{{ task.full_description }}">
+    </p>
+
+    <p>
+    <label>Status</label>
+    <select name="status">
+        {% for status in STATUS_CHOICES %}
+        <option value="{{ status.0 }}">{{ status.1 }}</option>
+        {% endfor %}
+    </select>
+    </p>
+
+    <p>
+    <label>Deadline</label>
+    <input type='text' placeholder="YYYY-mm-dd" name="deadline" value="{{ task.deadline }}"><br/>
+    </p>
+
+    <input class="btn btn-primary" type="submit" value="{{ button_text }}">

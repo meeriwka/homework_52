@@ -7,32 +7,9 @@
 <h1>Update task</h1>
 
 <form method="POST" action="{% url 'task_update' task.pk %}">
-    {% csrf_token %}
-    <p>
-    <label>Description:</label>
-    <input type="text" name="description" value="{{ task.description }}">
-    </p>
 
-    <p>
-    <label>Full description:</label>
-    <input type="text" name="full_description" value="{{ task.full_description }}">
-    </p>
+    {% include 'partial/task_form.html' with button_text='Update' %}
 
-    <p>
-    <label>Status</label>
-    <select name="status">
-        {% for status in STATUS_CHOICES %}
-        <option value="{{ status.0 }}">{{ status.1 }}</option>
-        {% endfor %}
-    </select>
-    </p>
-
-    <p>
-    <label>Deadline</label>
-    <input type='text' placeholder="YYYY-mm-dd" name="deadline" value="{{ task.deadline }}"><br/>
-    </p>
-
-    <input class="btn btn-primary" type="submit" value="Update">
 </form>
 
 {% endblock %}
