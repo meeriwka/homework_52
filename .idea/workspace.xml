@@ -4,10 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9ed85469-0a0c-4c9b-9dd1-55fb562ab479" name="Changes" comment="реализовала частичный шаблон в обновлении и добавлении задачи">
-      <change afterPath="$PROJECT_DIR$/to_do_list/webapp/forms.py" afterDir="false" />
+    <list default="true" id="9ed85469-0a0c-4c9b-9dd1-55fb562ab479" name="Changes" comment="создала форму задачи и использовала ее на страницах создания и редактирования задачи">
+      <change afterPath="$PROJECT_DIR$/to_do_list/webapp/templates/task_delete.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/to_do_list/webapp/templates/partial/task_form.html" beforeDir="false" afterPath="$PROJECT_DIR$/to_do_list/webapp/templates/partial/task_form.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/to_do_list/webapp/templates/task_detail.html" beforeDir="false" afterPath="$PROJECT_DIR$/to_do_list/webapp/templates/task_detail.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/to_do_list/webapp/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/to_do_list/webapp/views.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -25,8 +25,8 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Setup Script" />
-        <option value="HTML File" />
         <option value="Python Script" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
@@ -276,7 +276,15 @@
       <option name="project" value="LOCAL" />
       <updated>1762421850560</updated>
     </task>
-    <option name="localTasksCounter" value="23" />
+    <task id="LOCAL-00023" summary="создала форму задачи и использовала ее на страницах создания и редактирования задачи">
+      <option name="closed" value="true" />
+      <created>1762425313326</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1762425313326</updated>
+    </task>
+    <option name="localTasksCounter" value="24" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -317,7 +325,8 @@
     <MESSAGE value="создала директорию partial и частичный шаблон task_form.html" />
     <MESSAGE value="добавила логику обновления задачи" />
     <MESSAGE value="реализовала частичный шаблон в обновлении и добавлении задачи" />
-    <option name="LAST_COMMIT_MESSAGE" value="реализовала частичный шаблон в обновлении и добавлении задачи" />
+    <MESSAGE value="создала форму задачи и использовала ее на страницах создания и редактирования задачи" />
+    <option name="LAST_COMMIT_MESSAGE" value="создала форму задачи и использовала ее на страницах создания и редактирования задачи" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/homework_52$views.coverage" NAME="views Coverage Results" MODIFIED="1762418836609" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/to_do_list/webapp" />

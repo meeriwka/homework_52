@@ -32,10 +32,13 @@ def task_create_view(request, *args, **kwargs):
             return render(request, 'task_create.html', {'form': form, 'STATUS_CHOICES': STATUS_CHOICES})
 
 
-def task_delete_view(request, *args, pk, **kwargs):
+def task_delete_view(request, pk):
     task = get_object_or_404(Task, pk=pk)
-    task.delete()
-    return redirect('tasks_list')
+    if request.method == 'GET':
+        return render(request, 'task_delete.html', {'task': task})
+    elif request.method == 'POST':
+        task.delete()
+        return redirect('tasks_list')
 
 
 
